@@ -1,0 +1,14 @@
+const express = require('express')
+
+const useController=require('../controller/userController')
+
+const router = express.Router()
+
+router.post('/api/register',useController.registerAPI)
+
+router.post('/api/login',useController.loginAPI)
+
+module.exports = router;
+
+
+
